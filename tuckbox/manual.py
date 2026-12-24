@@ -448,14 +448,16 @@ SECTIONS: list[tuple[str, list[tuple[str, object]]]] = [
              "looks for these, and is relaxed about capitals and "
              "wording:"),
             ("rows", [
-                ("key", "The search key. The only column that is "
-                        "required."),
-                ("kind", "The type. Any type named here that does not "
-                         "exist yet is created for you."),
+                ("key", "The search key. Required."),
+                ("body", "The content. Required."),
+                ("kind", "The type. A type that does not exist yet is "
+                         "created for you. Blank means command."),
                 ("note", "The description. Also accepted as description, "
                          "purpose, about, why or comment."),
-                ("body", "The content."),
                 ("tags", "Keywords, comma separated."),
+                ("queue", "yes to hand the entry over in parts."),
+                ("split", "line (the default), paragraph or sentence."),
+                ("run", "yes to allow running it. Command entries only."),
             ]),
             ("p",
              "The first time you press the button it shows you what it "

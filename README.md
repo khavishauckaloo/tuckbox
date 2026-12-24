@@ -277,10 +277,15 @@ often writes). The first row holds column names:
 | Column | Holds | Required |
 |---|---|:---:|
 | `key` | Search key | ✅ |
-| `kind` | Type, created if missing | |
+| `body` | Content | ✅ |
+| `kind` | Type, created if missing. Blank means `command` | |
 | `note` | Description (also `description`, `purpose`, `about`, `why`, `comment`) | |
-| `body` | Content | |
 | `tags` | Keywords, separated by commas | |
+| `queue` | `yes` to hand the entry over in parts | |
+| `split` | `line` (the default), `paragraph` or `sentence` | |
+| `run` | `yes` to allow running it. `command` entries only | |
+
+A row with no key or no content is skipped.
 
 The first press shows a preview. The second imports.
 
