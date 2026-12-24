@@ -1,26 +1,24 @@
-<div align="center">
-
-<img src=".github/icon.png" width="112" height="112" alt="Tuckbox">
-
-<h1>Tuckbox</h1>
-
-<p><strong>Save the things you keep retyping and get them back with one key.</strong></p>
-
-<p>
-  <a href="https://github.com/khavishauckaloo/tuckbox/actions/workflows/tests.yml">
-    <img src="https://github.com/khavishauckaloo/tuckbox/actions/workflows/tests.yml/badge.svg"
-         alt="Tests"></a>
-  <img src="https://img.shields.io/badge/version-1.0.1-4682b4" alt="Version">
-  <img src="https://img.shields.io/badge/Linux-informational" alt="Platforms">
-  <img src="https://img.shields.io/badge/licence-MIT-green" alt="Licence">
+<p align="center">
+  <img src=".github/icon.png" width="128" alt="Tuckbox icon">
 </p>
 
-<p>
+<h1 align="center">Tuckbox</h1>
+
+<p align="center"><i>Save the things you keep retyping and get them back with one key.</i></p>
+
+<p align="center">
+  <a href="https://github.com/khavishauckaloo/tuckbox/actions/workflows/tests.yml"><img src="https://github.com/khavishauckaloo/tuckbox/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+  <img src="https://img.shields.io/badge/version-1.0.1-4682b4" alt="Version">
+  <a href="https://github.com/khavishauckaloo/tuckbox/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/platform-Linux-lightgrey" alt="Linux">
+</p>
+
+<p align="center">
   <a href="#installing"><b>Install</b></a>
   &nbsp;&middot;&nbsp;
-  <a href="#a-walk-through-it-start-to-finish"><b>Walk through it</b></a>
+  <a href="#getting-started"><b>Walk through it</b></a>
   &nbsp;&middot;&nbsp;
-  <a href="#every-feature"><b>Features</b></a>
+  <a href="#more-features"><b>Features</b></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/khavishauckaloo/tuckbox/releases"><b>Releases</b></a>
   &nbsp;&middot;&nbsp;
@@ -29,14 +27,10 @@
   <a href="ARCHITECTURE.md"><b>Architecture</b></a>
 </p>
 
-<br>
-
-<img src="docs/screenshots/picker-search.png" width="720"
+<p align="center">
+  <img src="docs/screenshots/picker-search.png" width="720"
      alt="The Tuckbox picker during a search">
-
-</div>
-
----
+</p>
 
 ## Contents
 
@@ -53,8 +47,6 @@
 - [Your data](#your-data)
 - [Uninstalling](#uninstalling)
 - [For developers](#for-developers)
-
----
 
 ## What it does
 
@@ -82,8 +74,6 @@ real desktop. [TESTING.md](TESTING.md) lists what needs checking by hand.
 Tuckbox does copying, a global shortcut, automatic pasting, start at login, a
 menu entry and a tray icon, on Wayland and X11, under GNOME, KDE, Sway and
 Hyprland.
-
----
 
 ## Installing
 
@@ -131,8 +121,6 @@ The installer asks before it does any of these:
 To update a source install, run `git pull` and then `./setup.py`. Your entries
 and settings are kept.
 
----
-
 ## Getting started
 
 ### 1. Set a shortcut
@@ -142,7 +130,9 @@ shortcut**, press the keys you want and click **Apply**. `Ctrl+Alt+Space` is
 a good choice. There is no default. A second field sets an optional shortcut
 for the library window.
 
-![Preferences with both shortcut fields](docs/screenshots/preferences.png)
+<p align="center">
+  <img src="docs/screenshots/preferences.png" alt="Preferences with both shortcut fields">
+</p>
 
 | Desktop | Where the key is kept | Needs Tuckbox running? |
 |---|---|:---:|
@@ -168,7 +158,9 @@ Click **New entry** and fill in:
 
 **Description** and **Keywords** are optional.
 
-![An entry in the editor](docs/screenshots/editor.png)
+<p align="center">
+  <img src="docs/screenshots/editor.png" alt="An entry in the editor">
+</p>
 
 ### 4. Use it
 
@@ -181,9 +173,9 @@ Click the funnel in the search box to search keys, keywords, types or a mix,
 then click **Save**. Only the search key is on by default. Entry content is
 never searched.
 
-![The search filter](docs/screenshots/search-funnel.png)
-
----
+<p align="center">
+  <img src="docs/screenshots/search-funnel.png" alt="The search filter">
+</p>
 
 ## The picker
 
@@ -204,13 +196,13 @@ Spaces are part of the search, so `invoice footer note` is one phrase.
 - A picture: copies it as a file instead of an image. 
 - Anything else: same as `Enter`.
 
----
-
 ## The library
 
 Types are on the left, entries in the middle and the editor on the right.
 
-![The library window](docs/screenshots/library.png)
+<p align="center">
+  <img src="docs/screenshots/library.png" alt="The library window">
+</p>
 
 | Field | Use |
 |---|---|
@@ -230,8 +222,6 @@ or found with `tuckbox ?key`.
 **Deleting.** Click **Delete entries**, tick what you want and confirm. The
 confirmation names everything that will be removed.
 
----
-
 ## More features
 
 ### Commands
@@ -240,7 +230,9 @@ Turn on **Allow running this command** for a Command entry. In the picker,
 `Shift`+`Enter` shows it and a second `Shift`+`Enter` runs it. Plain `Enter`
 only copies.
 
-![A command with running allowed](docs/screenshots/command.png)
+<p align="center">
+  <img src="docs/screenshots/command.png" alt="A command with running allowed">
+</p>
 
 ### Entries in parts
 
@@ -308,7 +300,9 @@ one. Imported keys are prefixed with the pack name, such as
 copy, rename the file. A damaged pack is rejected completely. **Delete
 packs…** removes them.
 
-![Selecting a pack to delete](docs/screenshots/packs.png)
+<p align="center">
+  <img src="docs/screenshots/packs.png" alt="Selecting a pack to delete">
+</p>
 
 `tuckbox seed` adds a few example entries.
 
@@ -317,8 +311,6 @@ packs…** removes them.
 - Files can be entries too, and can be dragged onto the editor.
 - Frequently used entries appear first in the picker.
 - The tray icon opens the picker, or a menu on right-click.
-
----
 
 ## Settings
 
@@ -343,9 +335,9 @@ Changes are saved as you make them.
 
 The same information is in the app under **Manual**.
 
-![The manual in the app](docs/screenshots/manual.png)
-
----
+<p align="center">
+  <img src="docs/screenshots/manual.png" alt="The manual in the app">
+</p>
 
 ## Updating
 
@@ -377,8 +369,6 @@ Run `tuckbox doctor`. It shows what is set up and how to fix what is not.
 | Parts skip ahead | Set parts to move on the picker shortcut. |
 | Update check fails | Check that you can reach github.com. |
 
----
-
 ## Your data
 
 | What | Location |
@@ -397,7 +387,9 @@ It shows seven numbered steps and what each one removes. From the app, and
 from a terminal on a desktop, a window shows the same with a progress bar.
 Use `--no-window` for the terminal only.
 
-![The uninstall window](docs/screenshots/uninstall.png)
+<p align="center">
+  <img src="docs/screenshots/uninstall.png" alt="The uninstall window">
+</p>
 
 A notification appears when installing or uninstalling starts and finishes.
 On Linux this needs a desktop that shows notifications. The `.deb` sends them
@@ -407,8 +399,6 @@ none.
 With **Keep my library** ticked, your entries stay. Without it, a backup of
 all entries is saved as `tuckbox-backup-<date>.tuckbox` in your home folder
 first. If the backup fails, nothing is removed.
-
----
 
 ## For developers
 
@@ -427,8 +417,6 @@ python3 tools/test-report.py --check      # fail if the list is stale
 python3 tools/test-report.py --xlsx test-cases.xlsx     # list as a spreadsheet
 ```
 
----
+## License
 
-## Licence
-
-MIT. See [LICENSE](LICENSE).
+[MIT](LICENSE) © 2026 Khavish Auckaloo.
