@@ -1,5 +1,5 @@
 Name:           tuckbox
-Version:        1.0.0
+Version:        1.0.1
 Release:        1%{?dist}
 Summary:        Searchable snippet library with a global hotkey picker
 
@@ -74,5 +74,8 @@ echo rpm > %{buildroot}%{_datadir}/tuckbox/install-method
 %{_datadir}/tuckbox/install-method
 
 %changelog
+* Thu Dec 24 2026 Khavish Auckaloo <a.khavish.personal@gmail.com> - 1.0.1-1
+- Correct the list of spreadsheet columns in the manual
+
 * Thu Dec 24 2026 Khavish Auckaloo <a.khavish.personal@gmail.com> - 1.0.0-1
 - First release

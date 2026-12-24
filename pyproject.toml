@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tuckbox"
-version = "1.0.0"
+version = "1.0.1"
 description = "A searchable library of snippets, emoji, templates and images, one hotkey away"
 readme = "README.md"
 requires-python = ">=3.10"

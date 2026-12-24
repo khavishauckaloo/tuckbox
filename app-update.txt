@@ -16,6 +16,10 @@
 # The version here must match __version__ in tuckbox/__init__.py, or the
 # app will keep offering an update that is already installed.
 
+## 1.0.1 - 2026-12-24
+- The manual now says a spreadsheet needs both a key and a content column.
+- The manual now lists the queue, split and run columns.
+
 ## 1.0.0 - 2026-12-24
 - A searchable library of commands, snippets, emoji, images and files, one
   keystroke away on GNOME, KDE, sway, Hyprland and X11

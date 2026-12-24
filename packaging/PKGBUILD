@@ -1,6 +1,6 @@
 # Maintainer: Khavish Auckaloo <a.khavish.personal@gmail.com>
 pkgname=tuckbox
-pkgver=1.0.0
+pkgver=1.0.1
 pkgrel=1
 pkgdesc="Searchable snippet library with a global hotkey picker"
 arch=('any')

@@ -10,7 +10,7 @@
   <a href="https://github.com/khavishauckaloo/tuckbox/actions/workflows/tests.yml">
     <img src="https://github.com/khavishauckaloo/tuckbox/actions/workflows/tests.yml/badge.svg"
          alt="Tests"></a>
-  <img src="https://img.shields.io/badge/version-1.0.0-4682b4" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.0.1-4682b4" alt="Version">
   <img src="https://img.shields.io/badge/Linux-informational" alt="Platforms">
   <img src="https://img.shields.io/badge/licence-MIT-green" alt="Licence">
 </p>
