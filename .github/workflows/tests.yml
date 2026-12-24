@@ -1,0 +1,80 @@
+# Run the test suite on every push to main and on every pull request.
+#
+# The release workflow runs the tests again before it builds anything, so a
+# release does not depend on anyone having looked at this badge.
+
+name: Tests
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Linux
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # The system Python, because it can import the system's GTK.
+      - name: Install GTK and a virtual display
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            python3-gi python3-gi-cairo gir1.2-gtk-4.0 python3-openpyxl \
+            python3-coverage xvfb xauth dbus
+
+      # -W error::ResourceWarning turns a leaked file or database handle
+      # into a failure. They are harmless on their own, but they bury the
+      # real output, and a green run full of warnings teaches people to
+      # stop reading it.
+      - name: Run the test suite, with coverage
+        run: |
+          xvfb-run -a dbus-run-session -- \
+            /usr/bin/python3 -W error::ResourceWarning -m coverage run \
+            -m unittest discover -s tests -v
+
+      # The figure goes on the run's summary page, and the build fails if
+      # it drops below the floor. Raise the floor as tests are added.
+      - name: Report coverage
+        run: |
+          /usr/bin/python3 -m coverage report --format=markdown >> "$GITHUB_STEP_SUMMARY"
+          /usr/bin/python3 -m coverage html -d coverage-html
+          /usr/bin/python3 -m coverage report --fail-under=70
+
+      - name: Keep the line-by-line report
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-html
+          path: coverage-html/
+
+  lint:
+    name: Lint and docs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Check for unused imports and undefined names
+        run: |
+          python3 -m pip install --quiet pyflakes
+          python3 -m pyflakes tuckbox/*.py tests/*.py tools/*.py
+
+      - name: Check the shell scripts parse
+        run: |
+          bash -n install.sh
+          bash -n packaging/build-deb.sh
+          bash -n tools/update-screenshots.sh
+          bash -n tools/test.sh
+
+      - name: Check the testing report is up to date
+        run: python3 tools/test-report.py --check

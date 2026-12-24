@@ -1,0 +1,26 @@
+# Tuckbox — what changed, and when.
+#
+# Tuckbox reads this file from GitHub to see whether a newer version
+# exists. Keep the newest version at the top.
+#
+# One block per version:
+#
+#     ## 1.2.3 - 2027-01-04
+#     - something that changed
+#     - something else
+#
+# Two hashes, the version, a dash, the date. Then one line per change,
+# each starting with a dash. Blank lines are ignored, and so is any line
+# starting with a single hash, like these ones.
+#
+# The version here must match __version__ in tuckbox/__init__.py, or the
+# app will keep offering an update that is already installed.
+
+## 1.0.0 - 2026-12-24
+- A searchable library of commands, snippets, emoji, images and files, one
+  keystroke away on GNOME, KDE, sway, Hyprland and X11
+- Entries in several parts, handed over one at a time
+- Commands run from the picker in a terminal, only when you allow it
+- Packs, and import from spreadsheets
+- A tray icon, a manual inside the app, and install and uninstall that show
+  each step

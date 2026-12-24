@@ -1,0 +1,25 @@
+{
+  "name": "Tuckbox",
+  "tagline": "Clipboard and snippet manager for Linux",
+  "description": "Everyone has a handful of things they retype constantly — an email signature, a\npostal address, a bank reference, a command they can never remember, an emoji\nburied three menus deep. Tuckbox keeps them in one place and puts them one\nkeystroke away.\n\nPress your shortcut anywhere on the desktop, type a few letters of what you\nwant, press Enter. It is on your clipboard, ready to paste. No digging through\nold emails or a notes file.\n\nMade for Linux. The picker appears over whatever application you happen to be in.",
+  "tags": [
+    "Python",
+    "GTK4",
+    "SQLite"
+  ],
+  "category": "Apps",
+  "type": "Productivity",
+  "symbol": "clipboard",
+  "install_notes": "",
+  "downloads": [
+    {
+      "platform": "Linux",
+      "url": "https://github.com/khavishauckaloo/tuckbox/releases/latest",
+      "keep_updated": false
+    }
+  ],
+  "icon": ".github/icon.png",
+  "screenshots": [
+    ".github/app/screenshot.png"
+  ]
+}

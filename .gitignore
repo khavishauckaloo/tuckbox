@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+dist/
+
+# The test-case workbook is generated on demand by
+# tools/test-report.py --xlsx. A committed copy would be a second
+# version of the truth, free to disagree with the suite.
+tuckbox-test-cases.xlsx
+*-test-cases.xlsx
+
+# Coverage output
+.coverage
+coverage-html/
