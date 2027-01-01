@@ -12,15 +12,15 @@
 @define-color tb_surface       #181818;
 @define-color tb_raised        #1e1e1e;
 @define-color tb_hover         #242424;
-@define-color tb_border        #2c2c2c;
-@define-color tb_border_hi     #4a4a4a;
+@define-color tb_border        #3f2a57;
+@define-color tb_border_hi     #6a4590;
 @define-color tb_text          #eeeeee;
 @define-color tb_text_dim      #a0a0a0;
 @define-color tb_text_faint    #777777;
-@define-color tb_accent        #e5e7eb;
-@define-color tb_accent_hi     #ffffff;
-@define-color tb_accent_lo     #bfc2c7;
-@define-color tb_on            #111111;
+@define-color tb_accent        #c45cff;
+@define-color tb_accent_hi     #c45cff;
+@define-color tb_accent_lo     #8b2fd0;
+@define-color tb_on            #ffffff;
 @define-color tb_danger        #c4564f;
 @define-color tb_danger_hi     #dd6f67;
 
@@ -574,17 +574,17 @@ button.sidebar-action:hover {
 /* Preferences is a different kind of destination from a pile of entries,
    so it gets its own colour rather than the entry-list blue. */
 .tb-list > row.settings-row:hover {
-  background-color: alpha(#e5e7eb, 0.16);
-  border-color: alpha(#e5e7eb, 0.42);
+  background-color: alpha(#c45cff, 0.16);
+  border-color: alpha(#c45cff, 0.42);
 }
 
 .tb-list > row.settings-row:selected {
-  background-color: alpha(#e5e7eb, 0.3);
+  background-color: alpha(#c45cff, 0.3);
   border-color: #4a4a4a;
 }
 
 .tb-list > row.settings-row:selected:hover {
-  background-color: alpha(#e5e7eb, 0.38);
+  background-color: alpha(#c45cff, 0.38);
 }
 
 .tb-list > row.settings-row:selected label {
@@ -1200,7 +1200,7 @@ entry.field-warn:focus-visible {
   color: #d4d4d4;
   font-size: 15px;
   background: rgba(229, 231, 235, 0.12);
-  border-left: 3px solid #e5e7eb;
+  border-left: 3px solid #c45cff;
   border-radius: 4px;
   padding: 10px 13px;
 }
@@ -1229,7 +1229,7 @@ entry.field-warn:focus-visible {
 /* The waiting part of a half-delivered entry. Marked out so it does not
    read as just another search result. */
 .queue-row {
-  border-left: 3px solid #e5e7eb;
+  border-left: 3px solid #c45cff;
   background: rgba(229, 231, 235, 0.10);
   border-radius: 6px;
 }
@@ -1270,7 +1270,7 @@ entry.field-warn:focus-visible {
 
 .scope-popover .scope-row:checked {
   background: rgba(229, 231, 235, 0.22);
-  border-color: #e5e7eb;
+  border-color: #c45cff;
 }
 
 .scope-popover .scope-row-name {

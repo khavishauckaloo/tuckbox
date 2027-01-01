@@ -329,7 +329,7 @@ def colour(kind: str) -> str:
     # Only the shipped type is hand-picked; every other type is the
     # user's, and gets a colour from its own name.
     fixed = {
-        "command": "#e5e7eb",
+        "command": "#c45cff",
     }
     if kind in fixed:
         return fixed[kind]

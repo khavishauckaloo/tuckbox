@@ -8,9 +8,9 @@
 
 <p align="center">
   <a href="https://github.com/khavishauckaloo/tuckbox/actions/workflows/tests.yml"><img src="https://github.com/khavishauckaloo/tuckbox/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <img src="https://img.shields.io/badge/version-1.0.1-4682b4" alt="Version">
-  <a href="https://github.com/khavishauckaloo/tuckbox/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/platform-Linux-lightgrey" alt="Linux">
+  <img src="https://img.shields.io/badge/version-1.0.1-8b2fd0" alt="Version">
+  <a href="https://github.com/khavishauckaloo/tuckbox/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-8b2fd0" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/platform-Linux-8b2fd0" alt="Linux">
 </p>
 
 <p align="center">
