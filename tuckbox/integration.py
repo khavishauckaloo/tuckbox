@@ -153,18 +153,8 @@ WantedBy=graphical-session.target
 """
 
 ICON_SVG = """\
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <!-- a bordered dark tile, so it stands off a dark page or panel -->
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1e1e1e"
-        stroke="#e5e7eb" stroke-width="3"/>
-  <!-- things tucked inside -->
-  <rect x="22" y="14" width="8" height="18" rx="2" fill="#a0a0a0"/>
-  <rect x="34" y="10" width="8" height="22" rx="2" fill="#eeeeee"/>
-  <!-- the box, with a prompt on its front -->
-  <path d="M11 29h42v19a5 5 0 0 1-5 5H16a5 5 0 0 1-5-5z" fill="#e5e7eb"/>
-  <path d="M20 36l6 5-6 5" fill="none" stroke="#111111" stroke-width="3.5"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M31 46h11" stroke="#111111" stroke-width="3.5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="64" height="64">
+<rect x="4" y="4" width="120" height="120" rx="28" fill="#1e1e1e" stroke="#e5e7eb" stroke-width="6"/><g transform="translate(64 64) scale(.94) translate(-64 -64)"><rect x="32" y="34" width="64" height="68" rx="11" fill="#e5e7eb" opacity="1"/><rect x="47" y="25" width="34" height="20" rx="8" fill="#c45cff" opacity="1"/><rect x="44" y="58" width="40" height="8" rx="4" fill="#1e1e1e" opacity="1"/><rect x="44" y="74" width="40" height="8" rx="4" fill="#1e1e1e" opacity="1"/><rect x="44" y="90" width="24" height="0" rx="0" fill="#1e1e1e" opacity="1"/></g>
 </svg>
 """
 
