@@ -10,12 +10,12 @@
   "category": "Apps",
   "type": "Productivity",
   "symbol": "clipboard",
-  "install_notes": "",
+  "install_notes": "Linux: sudo apt install ./tuckbox_*_all.deb",
   "downloads": [
     {
       "platform": "Linux",
-      "url": "https://github.com/khavishauckaloo/tuckbox/releases/latest",
-      "keep_updated": false
+      "url": "https://github.com/khavishauckaloo/tuckbox/releases/download/v1.0.1/tuckbox_1.0.1_all.deb",
+      "keep_updated": true
     }
   ],
   "icon": ".github/icon.png",
